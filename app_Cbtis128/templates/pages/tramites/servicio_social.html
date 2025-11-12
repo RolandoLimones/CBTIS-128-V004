@@ -1,0 +1,61 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<div class="contenedor-principal">
+    <h2>SERVICIO SOCIAL</h2>
+        <div class="seccion-gris">
+            <h3>Requisitos para Realizar Servicio Social</h3>
+                <div class="cuadro-guinda-izquierda">
+                    <h4>Semestre Mínimo</h4>
+                    <p>3er semestre para trabajar en la escuela</p>
+                    <p>4to semestre para trabajar en instituciones externas</p>
+                </div>
+                <div class="cuadro-guinda-centro">
+                    <h4>Duración</h4>
+                    <p>480 horas mínimo</p>
+                </div>
+                <div class="cuadro-guinda-derecha">
+                    <h4>Horario</h4>
+                    <p>4 horas diarias</p>
+                    <p>20 horas semanales</p>
+                </div>
+        </div>
+                
+        <div class="contenedor-rojo">
+            <h3>Procedimiento para Iniciar Servicio Social</h3>
+            <ol>
+                <li>Busca una institución donde realizar el servicio social y verifica que tengan vacantes.</li>
+                <li>Solicita los requisitos específicos de la institución (horarios, actividades, etc.).</li>
+                <li>Una vez confirmada la institución, dirígete al Departamento de Servicio Social en Control Escolar.</li>
+                <li>Recibirás códigos QR para descargar los formatos requeridos.</li>
+                <li>Llena los formatos con tus datos y los de la institución (dirección y firma del jefe inmediato).</li>
+            </ol>
+            <img class="imagen-izquierda" src="{% static 'imagenes/tramites/servicio_social.jpeg' %}" alt="">
+        </div>
+                
+        <div class="contenedor-gris">
+            <h3>Durante el Servicio Social</h3>
+            <ol>
+                <li>Realiza 3 reportes bimestrales (cada dos meses) detallando las actividades realizadas.</li>
+                <li>Al finalizar, elabora un ensayo sobre tu experiencia y conocimientos adquiridos.</li>
+                <li>Entrega todos los reportes y el ensayo en el Departamento de Servicio Social.</li>
+            </ol>
+            <img class="imagen-derecha" src="{% static 'imagenes/tramites/servicio_social_2.png' %}" alt="">
+        </div>
+                
+        <div class="contenedor-azul">
+            <h3>Documentación a Entregar</h3>
+            <ul>
+                <li>Formato de inicio de servicio social (llenado y firmado)</li>
+                <li>3 reportes bimestrales de actividades</li>
+                <li>Ensayo final de experiencia</li>
+                <li>Carta de terminación de la institución receptora</li>
+            </ul>
+            <p>¡Listo! Has completado tu servicio social satisfactoriamente.</p>
+        </div>
+
+        <div class="nota">
+            <p><strong>Recomendación:</strong> Entrega tus reportes bimestrales puntualmente cada dos meses para evitar problemas y posibles interrogatorios sobre retrasos en la entrega.</p>
+        </div>
+</div>
+{% endblock %}

@@ -1,0 +1,64 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<div class="contenedor-principal">
+    <h2>RECURSAMIENTO</h2>
+            <div class="cuadro-rojo-izquierda">
+                <h3>Extraordinario</h3>
+                <p><strong>Costo:</strong> $30 pesos por materia</p>
+                <p><strong>Modalidad:</strong> Examen</p>
+                <p><strong>Recomendado para:</strong> Alumnos que necesitan regularizar 1-2 materias</p>
+            </div>
+                    
+            <div class="cuadro-rojo-derecha">
+                <h3>Recurso Intersemestral</h3>
+                <p><strong>Costo:</strong> $250 pesos</p>
+                <p><strong>Modalidad:</strong> Clases + Examen</p>
+                <p><strong>Recomendado para:</strong> Alumnos que necesitan regularizar 3+ materias</p>
+            </div>
+                
+        <div class="contenedor-rojo">
+            <h3>Extraordinario</h3>
+            <p>Si deseas presentar un examen extraordinario, sigue estos pasos:</p>
+            <ol>
+                <li>Dirígete a Control Escolar para que sellen tu historial académico y te informen cuántos extraordinarios debes presentar.</li>
+                <li>Acude a Recursos Financieros para obtener información sobre el pago del extraordinario.</li>
+                <li>Realiza el pago de $30 pesos por materia en el banco correspondiente.</li>
+                <li>Llena el formato E5 en línea para notificar a la Secretaría de Educación.</li>
+                <li>Entrega en Control Escolar:
+                    <ul>
+                        <li>Original y copia del comprobante de pago del banco</li>
+                        <li>Formato E5 impreso</li>
+                        <li>Historial académico sellado</li>
+                    </ul>
+                </li>
+                <li>Consulta con tu maestro o en el Departamento de Servicios Docentes la fecha, hora y lugar del examen.</li>
+            </ol>
+            <p>¡Listo! Ya realizaste tu extraordinario.</p>
+            <img class="imagen-izquierda" src="{% static 'imagenes/tramites/examen_aprobado.jpeg' %}" alt="">
+        </div>
+                
+        <div class="contenedor-gris">
+            <h3>Recurso Intersemestral</h3>
+            <p>Si prefieres tomar un recurso intersemestral, sigue este procedimiento:</p>
+            <ol>
+                <li>Dirígete a Control Escolar para que sellen tu historial académico y te informen cuántos recursos debes tomar.</li>
+                <li>Acude a Recursos Financieros para realizar el pago de $250 pesos y llevar tu historial académico.</li>
+                <li>El personal llenará el formato E5 por ti.</li>
+                <li>Después del pago, consulta con tu profesor o en el Departamento de Servicios Docentes las fechas y lugar donde se impartirán las clases de recursos.</li>
+                <li>Asiste puntualmente a todas las clases programadas.</li>
+                <li>Presenta el examen final del recurso.</li>
+            </ol>
+            <p>¡Listo! Ya completaste tu recurso intersemestral.</p>
+            <img class="imagen-derecha" src="{% static 'imagenes/tramites/aprobado.jpeg' %}" alt="">
+        </div>
+                
+        <div class="nota">
+            <p><strong>Nota sobre el Formato E5:</strong> Si no sabes cómo llenar el formato E5, fuera de Recursos Financieros encontrarás las instrucciones detalladas para completarlo correctamente.</p>
+        </div>
+                
+        <div class="nota-importante">
+            <p><strong>IMPORTANTE:</strong> Los pagos deben realizarse en las fechas establecidas en el calendario oficial. No se aceptarán pagos extemporáneos.</p>
+        </div>
+</div>
+{% endblock %}

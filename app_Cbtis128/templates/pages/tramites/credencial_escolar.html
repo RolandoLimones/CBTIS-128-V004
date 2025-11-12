@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<div class="contenedor-principal">
+    <h2>CREDENCIAL ESCOLAR</h2>
+        <div class="contenedor-rojo">
+            <h3>Reposición de Credencial (en caso de extravío o robo)</h3>
+            <p>Si por alguna razón tu credencial se extravía o te la roban, sigue estos pasos:</p>
+            <ol>
+                <li>Dirígete a Recursos Financieros para realizar el pago correspondiente. El costo es de $100 pesos.</li>
+                <li>Recibirás un comprobante de pago.</li>
+                <li>Con el comprobante, dirígete a Control Escolar y solicita la reposición de tu credencial.</li>
+                <li>Te tomarán una nueva fotografía para la credencial.</li>
+                <li>Espera unos minutos mientras procesan tu nueva credencial.</li>
+            </ol>
+            <p>¡Listo! Ya tienes tu nueva credencial escolar.</p>
+            <img class="imagen-izquierda" src="{% static 'imagenes/tramites/credencial_1.png' %}" alt="">
+        </div>
+                
+        <div class="contenedor-gris">
+            <h3>Renovación de Credencial (para nuevo ciclo escolar)</h3>
+            <p>Para renovar tu credencial al inicio de un nuevo ciclo escolar:</p>
+            <ol>
+                <li>Dirígete a Control Escolar con tu credencial actual.</li>
+                <li>Solicita la renovación de tu credencial.</li>
+                <li>El personal te colocará un sticker de renovación en la parte posterior de tu credencial.</li>
+            </ol>
+            <p>¡Listo! Tu credencial ya está renovada y válida para el nuevo ciclo escolar.</p>
+            <img class="imagen-derecha" src="{% static 'imagenes/tramites/credencial_2.png' %}" alt="">
+        </div>
+                
+        <div class="nota">
+            <p><strong>Nota:</strong> Recuerda que tu credencial escolar es un documento de identificación oficial dentro de la institución. Mantenla en buen estado y evita su extravío.</p>
+        </div>
+</div>
+{% endblock %}

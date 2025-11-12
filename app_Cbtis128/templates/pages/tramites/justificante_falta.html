@@ -1,0 +1,53 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<div class="content-box">
+    <h2>JUSTIFICANTE DE FALTA</h2>
+        <div class="contenedor-azul-izquierda">
+            <h3>Falta por Enfermedad</h3>
+            <h4>Documentación Requerida:</h4>
+            <ul>
+                <li>Receta médica (en caso de enfermedad)</li>
+                <li>Copia de credencial de elector del padre/madre/tutor</li>
+            </ul>
+        </div>
+        <div class="contenedor-azul-derecha">
+            <h3>Falta por Otros Motivos</h3>
+            <h4>Documentación Requerida:</h4>
+            <ul>
+                <li>Carta justificativa</li>
+                <li>Copia de credencial de elector del padre/madre/tutor</li>
+
+            </ul>
+        </div>
+        <div class="contenedor-rojo">
+            <h3>Falta por Enfermedad</h3>
+            <p>Si faltas por enfermedad, sigue estos pasos:</p>
+            <ol>
+                <li>Dirígete al Departamento de Enfermería.</li>
+                <li>Entrega la receta médica y la copia de la credencial de tu padre/madre/tutor.</li>
+                <li>Proporciona tu nombre y grupo para elaborar tu justificante.</li>
+                <li>Los estudiantes de servicio social te entregarán tu justificante aproximadamente dos horas después.</li>
+            </ol>
+            <p>¡Listo! Ya tienes tu justificante médico.</p>
+            <img class="imagen-izquierda" src="{% static 'imagenes/tramites/falta_enfermedad.png' %}" alt="">
+        </div>
+                
+        <div class="contenedor-gris">
+            <h3>Falta por Otros Motivos</h3>
+            <p>Para faltas que no sean por enfermedad:</p>
+            <ol>
+                <li>Dirígete a Orientación con tu padre/madre/tutor.</li>
+                <li>Explica el motivo de la falta.</li>
+                <li>Entrega una carta justificativa firmada por tu tutor.</li>
+                <li>Espera la validación y firma del justificante.</li>
+            </ol>
+            <p>¡Listo! Tu falta ha sido justificada.</p>
+            <img class="imagen-derecha" src="{% static 'imagenes/tramites/falta.jpeg' %}" alt="">
+        </div>
+                
+        <div class="nota">
+            <p><strong>Nota:</strong> Los justificantes deben solicitarse dentro de los 3 días hábiles siguientes a la falta. Después de este plazo, no se aceptarán justificantes.</p>
+        </div>
+</div>
+{% endblock %}

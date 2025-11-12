@@ -1,0 +1,94 @@
+{
+    "pages": [
+        {
+            "title": "Inicio",
+            "url": "/",
+            "urlname": "index",
+            "content": "CONOCENOS Misión Ser el medio fundamental para Adquirir, Transmitir y Acreditar la Cultura Tecnológica, formando Bachilleres Técnicos con un alto Nivel Académico y Tecnológico, preparados para responder a las necesidades del Desarrollo Estatal, a la preservación de nuestros recursos naturales, a la producción, y el desarrollo de bienes y servicios, en una estrecha Vinculación con el Sector Productivo, Educativo, Gubernamental y Social."
+        },
+        {
+            "title": "Transparencia",
+            "url": "/transparencia/",
+            "urlname": "transparencia",
+            "content": "Información sobre transparencia y acceso a la información del CBTis 128"
+        },
+        {
+            "title": "Avisos de privacidad",
+            "url": "/avisos-privacidad/",
+            "urlname": "avisos_privacidad",
+            "content": "Consulta nuestros avisos de privacidad y manejo de datos personales"
+        },
+        {
+            "title": "Contacto",
+            "url": "/contacto/",
+            "urlname": "contacto",
+            "content": "Ponte en contacto con nosotros, dirección, teléfono y correo electrónico"
+        },
+        {
+            "title": "Grupos Culturales",
+            "url": "/grupos-culturales/",
+            "urlname": "grupos-culturales",
+            "content": "Conoce los grupos culturales disponibles para alumnos: danza, música, teatro y más"
+        },
+        {
+            "title": "Grupos Deportivos",
+            "url": "/grupos-deportivos/",
+            "urlname": "grupos-deportivos",
+            "content": "Participa en nuestros grupos deportivos: fútbol, básquetbol, voleibol y más"
+        },
+        {
+            "title": "Credencial Escolar",
+            "url": "/credencial-escolar/",
+            "urlname": "credencial_escolar",
+            "content": "Solicita o renueva tu credencial escolar, requisitos y proceso"
+        },
+        {
+            "title": "Justificante de Falta",
+            "url": "/justificante-falta/",
+            "urlname": "justificante_falta",
+            "content": "Tramita tu justificante de falta, documentos necesarios y procedimiento"
+        },
+        {
+            "title": "Constancia",
+            "url": "/constancia/",
+            "urlname": "constancia",
+            "content": "Solicita constancias de estudio, inscripción o calificaciones"
+        },
+        {
+            "title": "Titulación",
+            "url": "/titulacion/",
+            "urlname": "titulacion",
+            "content": "Información sobre el proceso de titulación, modalidades y requisitos"
+        },
+        {
+            "title": "Servicio Social",
+            "url": "/servicio-social/",
+            "urlname": "servicio_social",
+            "content": "Realiza tu servicio social, requisitos, duración y liberación"
+        },
+        {
+            "title": "Recursamientos",
+            "url": "/recursamiento/",
+            "urlname": "recursamiento",
+            "content": "Información sobre recursamientos de materias, fechas y procedimiento"
+        },
+        {
+            "title": "Oferta Académica",
+            "url": "/oferta-academica/",
+            "urlname": "oferta_academica",
+            "content": "Conoce nuestras especialidades y carreras técnicas disponibles"
+        },
+        {
+            "title": "Departamentos",
+            "url": "/departamentos/",
+            "urlname": "departamentos",
+            "content": "Información sobre los departamentos administrativos y académicos"
+        },
+        {
+            "title": "Ubicación",
+            "url": "/ubicacion/",
+            "urlname": "ubicacion",
+            "content": "Encuentra nuestra ubicación, mapa y cómo llegar al CBTis 128"
+        }
+    ]
+}

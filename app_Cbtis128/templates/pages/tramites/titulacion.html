@@ -1,0 +1,62 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<div class="contenedor-principal">
+    <h2>TITULACIÓN</h2>
+        <div class="contendor-rojo">
+            <h3>Proceso de Titulación</h3>
+            <p>El proceso de titulación se realiza una vez que has completado tu servicio social y estás en 6to semestre. Sigue estos pasos:</p>
+                <ol>    
+                    <li>La escuela organiza sesiones fotográficas para el título durante el 6to semestre.</li>
+                    <li>Se publica una convocatoria en la página oficial de Facebook del CBTIS 128 llamando a los estudiantes para presentar documentación.</li>
+                    <li>Acude a la convocatoria con los siguientes documentos:
+                        <ul>
+                        <li>Certificado de secundaria (original y copia)</li>
+                        <li>Certificado de preparatoria (original y copia)</li>
+                        <li>Identificación oficial</li>
+                        <li>Otros documentos (Especificados en la siguiente sección)</li>
+                    </ul>
+                </li>
+                <li>Posteriormente, se publicará otra convocatoria en Facebook para la entrega oficial de títulos.</li>
+                <li>Acude en la fecha indicada para recibir tu título.</li>
+            </ol>
+            <p>¡Listo! Ya tienes tu título de técnico profesional.</p>
+            <img class="imagen-izquierda" src="{% static 'imagenes/tramites/titulacion.jpeg' %}" alt="">
+        </div>
+                
+        <div class="Contenedor-azul">
+            <h4>Documentación Requerida para Titulación:</h4>
+            <ul>
+                <li>Certificado de secundaria (original y 2 copias)</li>
+                <li>Certificado de bachillerato (original y 2 copias)</li>
+                <li>Acta de nacimiento (original y 2 copias)</li>
+                <li>INE (original y 2 copias)</li>
+                <li>CURP (2 copias)</li>
+                <li>Comprobante de domicilio (2 copias)</li>
+                <li>4 fotografías tamaño título (blanco y negro, frente, con traje formal)</li>
+                <li>Constancia de servicio social liberado</li>
+                <li>Constancia de prácticas profesionales</li>
+            </ul>
+        </div>
+                
+        <div class="linea-tiempo-gris">
+            <h3>Linea de Tiempo del Proceso</h3>
+            <div class="cuadro-guinda-izquierda">
+                <h4>6to Semestre</h4>
+                <p>Se toman fotografías para el título y se inicia el proceso de documentación.</p>
+            </div>
+            <div class="cuadro-guinda-centro">
+                <h4>Convocatoria 1</h4>
+                <p>Entrega de documentación requerida según fechas establecidas en Facebook.</p>
+            </div>
+            <div class="cuadro-guinda-derecha">
+                <h4>Convocatoria 2</h4>
+                <p>Entrega oficial de títulos en ceremonia programada.</p>
+            </div>
+        </div>
+                
+        <div class="nota">
+            <p><strong>Nota:</strong> Es fundamental estar atento a las publicaciones en la página oficial de Facebook del CBTIS 128, ya que todas las convocatorias y fechas importantes se anuncian por ese medio.</p>
+        </div>
+</div> 
+{% endblock %}
